@@ -20,6 +20,7 @@ define('FOOTER_TEMPLATE', 1);
 <script src="js/jquery.min.js" crossorigin="anonymous"></script>
 <script src="js/bootstrap.min.js" crossorigin="anonymous"></script>
 <script src="js/main.js"></script>
+<script src="js/test.js"></script>
 
 </body>
 </html>
